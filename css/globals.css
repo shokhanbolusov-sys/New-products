@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    font-family: inherit;
+}
+
+a, a:hover {
+    color: #000;
+    text-decoration: none;
+}
+
+a,
+span,
+label,
+textarea,
+button,
+input {
+    display: inline-block;
+    font-family: inherit;
+}
+
+ul, ol {
+    list-style-type: none;
+}
+
+:root {
+    --playfair: 'Playfair Display';
+    --noto-sans: 'Noto Sans';
+}
+
+.section-header {
+    margin-top: 90px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px; /* для адаптации*/
+    margin: 0 auto;
+
+}
+
+
+.products-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 270px);
+    gap: 30px 40px;
+    justify-content: center;
+}
+
+.product {
+   width: 270px;
+   height: 420px;
+}
+
+.images {
+    display: block;
+    margin-bottom: 12px;
+    width: 270px;
+    height: auto;
+}
+
+
+.content {
+    text-align: center;
+}
+
+.subtitle-1 {
+    font-weight: 400;
+    font-size: 14px;
+    color: #999999;
+}
+
+
+.title-2 {
+    font-family: var(--playfair);
+    padding: 16px 8px;
+    font-size: 42px;
+    text-align: center;
+    color: #000;
+}
+.title-3 {
+    font-family: var(--noto-sans);
+    font-weight: 400;
+    font-size: 20px;
+    font-family: initial;
+    color: #000;
+}
+
+.old_price {
+    width: 400;
+    font-size: 14px;
+    padding: 0 5px;
+    color: #999999;
+}
+
+.new_price {
+    color: #f72464;
+    width: 700;
+    font-size: 14px;
+}
+
+
+
+.contacts {
+    padding: 80px 0;
+    background-color: #252525;
+    color: #fff;
+    /* border-top-left-radius: ; */
+}
+
+.contacts-title {
+    margin-bottom: 65px;
+    font-size: 52px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.messagers {
+    display: flex;
+    column-gap: 30px;
+}
+
+
+
+.button {
+    font-family: var(--playfair);
+    width: 229px;
+    height: 42px;
+    border: 1px solid #f72464;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 10px;
+} 
+
+
+.footer {
+    padding: 30px 40px;
+    background-color: #1E1E1E;  
+    color: #5d5d5d;
+    text-align: center;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-link {
+    margin: 0 15px;
+    color: inherit;
+    font-family: var(--noto-sans);
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.footer-link:hover  {
+    color: yellow;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.icon-link  {
+    margin: 25px 10px;
+}
+
+.icon-link:hover {
+    scale: 1.2;
+    transform: 0.4s;
+}
+
+.footer-text {
+    color: #999;
+    font-family: var(--noto-sans);
+    font-weight: 400;
+    font-size: 14px;
+}
+
